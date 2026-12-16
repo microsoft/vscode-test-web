@@ -621,7 +621,8 @@ async function cliMain(): Promise<void> {
 		string: ['extensionDevelopmentPath', 'extensionTestsPath', 'browser', 'browserOption', 'browserType', 'quality', 'version', 'commit', 'waitForDebugger', 'folder-uri', 'permission', 'extensionPath', 'extensionId', 'sourcesPath', 'host', 'port', 'testRunnerDataDir'],
 		boolean: ['open-devtools', 'headless', 'hideServerLog', 'printServerLog', 'help', 'verbose', 'coi', 'esm'],
 		default: {
-			esm: null
+			esm: null,
+			headless: null
 		},
 		unknown: arg => {
 			if (arg.startsWith('-')) {
